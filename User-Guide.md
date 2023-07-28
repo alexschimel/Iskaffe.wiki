@@ -1,19 +1,30 @@
 Writing in progress...
 
-# Some important files management principles 
+# Warning
+
+# Formats supported
+
+* Kongsberg .all
+* Konsgberg .kmall
+
+# Memory/speed limitations
 
 To use Iskaffe, you need to first convert the files, and then load them in the program.
-
-In the raw files tab:
-* Files in  $\textcolor{gray}{\textsf{normal gray}}$ are not converted yet
-* Files in **$\textcolor{black}{\textsf{bold black}}$** are converted but not loaded
-* Files in **$\textcolor{green}{\textsf{bold green}}$** are converted and loaded
 
 Converted files are saved on your drive, in the same location as your raw data, in a “Coffee_files” folder. You are only limited by your drive capacity here. This may take a lot of space eventually if you convert too much. But you can simply delete this folder whenever (you’ll just need to reconvert the files if you want them later).
 
 Loading files takes up space in the live memory, so you will be limited by your machine’s capacity here about how many files you can load at a time. I’ll try to eventually provide estimates of how much data one can hope to load at a time, but you can try: if the software gets very slow or crash, that was too much! My fault for not coding with this limitation in mind, and now it will take a while to change my code to overcome this. I’ll get around to it eventually but it will take a while.
 
 Conversion takes much longer than loading, so it’s perhaps useful to just convert everything first when you are not using the software, and then load whichever you want to look at.
+
+# Raw files tab
+
+You convert raw data files and load them from the Raw files tab.
+
+In the raw files tab:
+* Files in  $\textcolor{gray}{\textsf{normal gray}}$ are not converted yet
+* Files in **$\textcolor{black}{\textsf{bold black}}$** are converted but not loaded
+* Files in **$\textcolor{green}{\textsf{bold green}}$** are converted and loaded
 
 You can use the “convert” button to convert files that are not converted yet, or REconvert files that are already converted (useful if you are using files that were converted with an older version of Iskaffe and thus may not be up to date with the latest software capabilities).
 
@@ -22,6 +33,7 @@ You can use the “load” button to load converted files
 If you try to load unconverted files, Iskaffe will ask you if you want to convert them first. That’s what is described in your document currently.
 
 # Visualization
+
 ## - (coverage)
 ## Backscatter
 ## Bathymetry
