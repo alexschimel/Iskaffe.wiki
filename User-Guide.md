@@ -9,40 +9,67 @@ Writing in progress...
 
 ## Memory/speed limitations
 
-To use Iskaffe, you need to first convert the files, and then load them in the program.
+To use Iskaffe, you need to first convert the raw data files, and then load those converted files in the program.
 
-Converted files are saved on your drive, in the same location as your raw data, in a “Coffee_files” folder. You are only limited by your drive capacity here. This may take a lot of space eventually if you convert too much. But you can simply delete this folder whenever (you’ll just need to reconvert the files if you want them later).
+Converted files are saved on your drive, in the same location as your raw data, in a “Coffee_files” folder. There in one subfolder per converted file. You are only limited by your drive capacity here. This may take a lot of space eventually if you convert a lot of data, but you can simply delete the "Coffee_files" folder whenever you need. Or you can delete the individual subfolders for each file you don't want to keep.
 
-Loading files takes up space in the live memory, so you will be limited by your machine’s capacity here about how many files you can load at a time. I’ll try to eventually provide estimates of how much data one can hope to load at a time, but you can try: if the software gets very slow or crash, that was too much! My fault for not coding with this limitation in mind, and now it will take a while to change my code to overcome this. I’ll get around to it eventually but it will take a while.
+Loading converted files takes up space in your system's live memory, so you will be limited by your machine’s RAM capacity about how many files you can load at a time. I will try to eventually provide estimates of how much data one can hope to load at a time, but that will also depend on your system. In the meantime, you can try yourself: if the software gets very slow or crashes, that was too much! My fault for coding without thinking about this limitation, and now it will take a while to change how my code manages data to overcome this. I’ll get around to it eventually but it will take a while.
 
-Conversion takes much longer than loading, so it’s perhaps useful to just convert everything first when you are not using the software, and then load whichever you want to look at.
+Conversion takes much longer than loading, so you may find it useful to just convert everything first, when you are not using the software, and then later load whichever files you want to look at.
+
+Last note: as I develop new features for CoFFee/Iskaffe, I may need to change the format of the converted data (usually, to convert more datagrams). If there is no more backward compatibility between a new version of Iskaffe and old converted data, Iskaffe will no longer recognize converted files as "converted" and you will need to re-convert them.
 
 # Raw files tab
 
-You convert raw data files and load them from the Raw files tab.
+You convert raw data files and load converted files from the Raw files tab.
 
 In the raw files tab:
 * Files in  $\textcolor{gray}{\textsf{normal gray}}$ are not converted yet
 * Files in **$\textcolor{black}{\textsf{bold black}}$** are converted but not loaded
 * Files in **$\textcolor{green}{\textsf{bold green}}$** are converted and loaded
 
-You can use the “convert” button to convert files that are not converted yet, or REconvert files that are already converted (useful if you are using files that were converted with an older version of Iskaffe and thus may not be up to date with the latest software capabilities).
+You can use the “Convert” button to convert files that are not converted yet, or re-convert files that are already converted.
 
-You can use the “load” button to load converted files
+You can use the “Load” button to load converted files. If you try to load unconverted files, Iskaffe will let you know that they need to be converted before being loaded.
 
-If you try to load unconverted files, Iskaffe will ask you if you want to convert them first. That’s what is described in your document currently.
+![image](https://github.com/alexschimel/Iskaffe/assets/8197102/64fb1310-4931-4926-a479-ae71353aae74)
 
-# Visualization
+To select which files to convert/load, simply check the corresponding boxes. You can right-click to "select all", "deselect all", "inverse selection" or "selected converted files only".
 
-## - (coverage)
-## Backscatter
-## Bathymetry
-## Slope
-## Modes
+If there are multiple modes among all loaded lines, you will receive a warning at this stage.
+
+![image](https://github.com/alexschimel/Iskaffe/assets/8197102/779b681d-bf8d-466c-a908-7171632b2f58)
+
+# Loaded lines tab
+
+Loaded lines are also listed in the Loaded lines tab. This separation of the Raw files tab and Loaded lines tab allows you to load lines from multiple folders at ease.
+
+Here you can unload lines by right-clicking on lines, and choose "Unload selected lines" from the context menu.
+
+![image](https://github.com/alexschimel/Iskaffe/assets/8197102/da593eaf-8f5e-45d8-a237-3d3d6fe0d30d)
+
+From the context menu, you can also reorder the lines (for now only chronologically).
+
+![image](https://github.com/alexschimel/Iskaffe/assets/8197102/edd881cb-2117-45c0-9cea-363a59407bed)
+
+# Process tab
+
+![image](https://github.com/alexschimel/Iskaffe/assets/8197102/d72ef5c9-7569-439e-b053-c66fa650bced)
+
+## Line process section
+
+### Gridding
+
+Set the grid size and click on "Grid"
+
+- (coverage)
+- Bathymetry
+- Slope
+- Modes
 
 When displaying the modes, you can click on the colour bar on the right side to get a popup window for a description of each mode. A bit better to read than in the “analysis results” section.
 
-# Line Process
+### Line analysis
 
 After clicking “Analyse”: 
 * The yellow stars represent soundings flagged as invalid in the system.
@@ -55,12 +82,18 @@ I am still developing this “bad pings” algo to try to be more consistent acr
 
 Since it is under development, no need to pay too much attention to this, but it will give you an estimate of the rate of weather dropouts so that could be good feedback for you and us. In my experience so far with the data I have tried, when you reach about 1% of bad pings, it usually means the conditions are quite bad for surveying. It would be good to see which number you get when you decide to stop surveying, and if those results stay consistent over time.
 
-# Survey process
+## Survey analysis
 
 All the “analyse survey” does for now is finding cells that are not covered with data within the “survey limits”. Eventually, I will get it to figure which cells have bad data too. Because the bad pings in the “line analysis” completely ignores if you have acquired good data over bad data.
 
+
+## Display section
+
+## Analysis Results section
+
 # Menu
-## Tools
+
+## Tools/Batch processing
 
 These two tools allow running the “parameter change analysis” and the “line analysis” (aka % bad soundings and % bad pings) on a folder of raw data without loading them in Iskaffe, aka without overloading the memory. 
 
