@@ -1,13 +1,13 @@
 Writing in progress...
 
-# Warning
+# Warnings
 
-# Formats supported
+## Formats supported
 
 * Kongsberg .all
 * Konsgberg .kmall
 
-# Memory/speed limitations
+## Memory/speed limitations
 
 To use Iskaffe, you need to first convert the files, and then load them in the program.
 
