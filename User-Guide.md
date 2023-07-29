@@ -99,7 +99,7 @@ If you click on the navigation line, the location of the cursor at the time of t
 
 # 5. Map view
 
-In the top-right corner of the Map view, there is a toolbar with icons for common interactions: Pan, Zoom-in, Zoom-out, and restore view (zoom-all-the-way-out).
+In the top-right corner of the Map view, there is a toolbar with icons for common interactions: Pan, Zoom-in, Zoom-out, and Restore view (zoom-all-the-way-out).
 
 ![image](https://github.com/alexschimel/Iskaffe/assets/8197102/2a68a998-42b8-4270-a894-a653fa59d3e7)
 
