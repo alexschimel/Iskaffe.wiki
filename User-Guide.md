@@ -1,13 +1,13 @@
 Written for Iskaffe 0.3.2 (**WRITING IN PROGRESS**)
 
-# Warnings
+# 1. Warnings
 
-## Formats supported
+## 1.1. Formats supported
 
 * Kongsberg .all
 * Konsgberg .kmall
 
-## Memory/speed limitations
+## 1.2. Memory/speed limitations
 
 To use Iskaffe, you need to first convert the raw data files, and then load those converted files in the program.
 
@@ -19,7 +19,7 @@ Conversion takes much longer than loading, so you may find it useful to just con
 
 Last note: as I develop new features for CoFFee/Iskaffe, I may need to change the format of the converted data (usually, to convert more datagrams). If there is no more backward compatibility between a new version of Iskaffe and old converted data, Iskaffe will no longer recognize converted files as "converted" and you will need to re-convert them.
 
-# Raw files tab
+# 2. `Raw files` tab
 
 You convert raw data files and load converted files from the Raw files tab.
 
@@ -40,7 +40,7 @@ If there are multiple modes among all loaded lines, you will receive a warning a
 
 ![image](https://github.com/alexschimel/Iskaffe/assets/8197102/779b681d-bf8d-466c-a908-7171632b2f58)
 
-# Loaded lines tab
+# 3. `Loaded lines` tab
 
 Loaded lines are also listed in the Loaded lines tab. This separation of the Raw files tab and Loaded lines tab allows you to load lines from multiple folders at ease.
 
@@ -52,13 +52,11 @@ From the context menu, you can also reorder the lines (for now only chronologica
 
 ![image](https://github.com/alexschimel/Iskaffe/assets/8197102/edd881cb-2117-45c0-9cea-363a59407bed)
 
-# Process tab
+# 4. `Process` tab
 
 ![image](https://github.com/alexschimel/Iskaffe/assets/8197102/d72ef5c9-7569-439e-b053-c66fa650bced)
 
-## Line process section
-
-## Analysis Results section
+## 4.1. `Line processing` section
 
 ### Gridding
 
@@ -84,12 +82,11 @@ I am still developing this “bad pings” algo to try to be more consistent acr
 
 Since it is under development, no need to pay too much attention to this, but it will give you an estimate of the rate of weather dropouts so that could be good feedback for you and us. In my experience so far with the data I have tried, when you reach about 1% of bad pings, it usually means the conditions are quite bad for surveying. It would be good to see which number you get when you decide to stop surveying, and if those results stay consistent over time.
 
-## Survey analysis
+## 4.2. `Survey processing` section
 
 All the “analyse survey” does for now is finding cells that are not covered with data within the “survey limits”. Eventually, I will get it to figure which cells have bad data too. Because the bad pings in the “line analysis” completely ignores if you have acquired good data over bad data.
 
-
-## Display section
+## 4.3. `Display` section
 
 When you hover the cursor over Map view, the location of the cursor (in the local UTM projection) are shown in the bottom part of the `Display` section of the `Process` tab. This information will change with mouse movement.
 
@@ -99,15 +96,17 @@ If you click on the navigation line, the location of the cursor at the time of t
 
 ![image](https://github.com/alexschimel/Iskaffe/assets/8197102/91fb6996-8115-4f5b-a0f4-1ece58766f2e)
 
-# Map view
+## 4.4. `Analysis Results` section
+
+# 5. Map view
 
 In the top-right corner of the Map view, there is a toolbar with icons for common interactions: pan, zoom-in, zoom-out, and zoom-all-the-way-out.
 
 ![image](https://github.com/alexschimel/Iskaffe/assets/8197102/2a68a998-42b8-4270-a894-a653fa59d3e7)
 
-# Menu
+# 6. Menu bar
 
-## Tools/Batch processing
+## 6.1. Tools/Batch processing
 
 These two tools allow running the “parameter change analysis” and the “line analysis” (aka % bad soundings and % bad pings) on a folder of raw data without loading them in Iskaffe, aka without overloading the memory. 
 
