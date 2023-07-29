@@ -79,7 +79,7 @@ I am still developing this “bad pings” algo to try to be more consistent acr
 * It has more than 50% of the soundings experience a drop of more than 3dB compared to the average level in the 10 previous pings.
   * This part of the algo may be tripped if the seafloor type changes perpendicular to the direction of surveying.
 
-Since it is under development, no need to pay too much attention to this, but it will give you an estimate of the rate of weather dropouts so that could be good feedback for you and us. In my experience so far with the data I have tried, when you reach about 1% of bad pings, it usually means the conditions are quite bad for surveying. It would be good to see which number you get when you decide to stop surveying, and if those results stay consistent over time.
+Since it is under development, no need to pay too much attention to this for now, but it will give you an estimate of the rate of weather dropouts. In my experience so far with the data I have tried, when you reach about 1% of bad pings, it usually means the conditions are quite bad for surveying.
 
 ## 4.2. `Survey processing` section
 
