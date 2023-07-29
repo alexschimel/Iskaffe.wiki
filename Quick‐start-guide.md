@@ -145,11 +145,17 @@ _Kopp_ finds all parameters in a list of files and track their changes.
 
 From the `Menu` bar at the top, select `Tools`, then `Batch processing`, then `Parameters analysis (Kopp)`.
 
+![image](https://github.com/alexschimel/Iskaffe/assets/8197102/4694fba1-1d4d-4f80-a9ab-de21d8d249aa)
+
+![image](https://github.com/alexschimel/Iskaffe/assets/8197102/870c8317-6051-4141-8ee9-6562c0867a8b)
+
 ## 2. Batch line analysis
 
 The bacth line analysis runs the same line analysis algorithm as described previously. 
 
 From the `Menu` bar at the top, select `Tools`, then `Batch processing`, then `Line analysis`.
+
+![image](https://github.com/alexschimel/Iskaffe/assets/8197102/f6cc86f5-baa7-4f7e-b1bc-883659ce7bdc)
 
 # Conclusion
 
