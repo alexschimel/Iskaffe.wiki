@@ -1,5 +1,4 @@
-Writing in progress...
-Written for Iskaffe 0.3.2
+Written for Iskaffe 0.3.2 (**WRITING IN PROGRESS**)
 
 # Introduction
 
