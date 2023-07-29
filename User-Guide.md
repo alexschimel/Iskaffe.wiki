@@ -58,6 +58,8 @@ From the context menu, you can also reorder the lines (for now only chronologica
 
 ## Line process section
 
+## Analysis Results section
+
 ### Gridding
 
 Set the grid size and click on "Grid"
@@ -89,7 +91,19 @@ All the “analyse survey” does for now is finding cells that are not covered 
 
 ## Display section
 
-## Analysis Results section
+When you hover the cursor over Map view, the location of the cursor (in the local UTM projection) are shown in the bottom part of the `Display` section of the `Process` tab. This information will change with mouse movement.
+
+![image](https://github.com/alexschimel/Iskaffe/assets/8197102/35e8720c-49cf-43e0-a23d-3b74c8c57cb9)
+
+If you click on the navigation line, the location of the cursor at the time of the click, the line that was clicked on, and the depth at this location are shown in the upper part of the `Display` section of the `Process` tab. This information will stay on the screen until you click somewhere else on the map, allowing you to copy this information.
+
+![image](https://github.com/alexschimel/Iskaffe/assets/8197102/91fb6996-8115-4f5b-a0f4-1ece58766f2e)
+
+# Map view
+
+In the top-right corner of the Map view, there is a toolbar with icons for common interactions: pan, zoom-in, zoom-out, and zoom-all-the-way-out.
+
+![image](https://github.com/alexschimel/Iskaffe/assets/8197102/2a68a998-42b8-4270-a894-a653fa59d3e7)
 
 # Menu
 
