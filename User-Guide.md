@@ -76,7 +76,7 @@ After clicking “Analyse”:
 
 I am still developing this “bad pings” algo to try to be more consistent across all sonar models, but for now a ping is flagged as “bad” if:
 * It has more than 10% of bad soundings, OR
-* It has more than 50% of the soundings experience a drop of more than 3dB compared to the average level in the 10 previous pings.
+* It has more than 50% of the soundings experience a drop of more than 3dB compared to the median level in the 10 previous pings (after a gate of 5 pings).
   * This part of the algo may be tripped if the seafloor type changes perpendicular to the direction of surveying.
 
 Since it is under development, no need to pay too much attention to this for now, but it will give you an estimate of the rate of weather dropouts. In my experience so far with the data I have tried, when you reach about 1% of bad pings, it usually means the conditions are quite bad for surveying.
