@@ -1,3 +1,5 @@
+(**WRITING IN PROGRESS**)
+
 # Introduction
 
 This quick-start guide presents a standard workflow for _Iskaffe_, using the main tools in the order they are supposed to be used. 
