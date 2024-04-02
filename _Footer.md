@@ -1,0 +1,1 @@
+Valid as of 01 August 2023 (Iskaffe [v0.3.2](https://github.com/alexschimel/Iskaffe/releases/tag/v0.3.2)). Contact [the authors](https://github.com/alexschimel/Iskaffe?tab=readme-ov-file#authors) if something is inaccurate or does not work.
