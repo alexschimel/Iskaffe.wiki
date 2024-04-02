@@ -1,5 +1,3 @@
-Written for Iskaffe 0.3.2 (**WRITING IN PROGRESS**)
-
 # 1. Introduction
 ## 1.1. Formats supported
 
