@@ -8,15 +8,15 @@
 
 ## 1.2. Memory/speed limitations
 
-To use Iskaffe, you need to first convert the raw data files, and then load those converted files in the program.
+To use _Iskaffe_, you need to first convert the raw data files, and then load those converted files in the program.
 
-Converted files are saved on your drive, in the same location as your raw data, in a “Coffee_files” folder. There in one subfolder per converted file. You are only limited by your drive capacity here. This may take a lot of space eventually if you convert a lot of data, but you can simply delete the "Coffee_files" folder whenever you need. Or you can delete the individual subfolders for each file you don't want to keep.
+Converted files are saved on your drive, in the same location as your raw data, in a `Coffee_files` folder. There is one subfolder per converted file. You are only limited by your drive capacity here. This may take a lot of space eventually if you convert a lot of data, but you can simply delete the `Coffee_files` folder whenever you need. Or you can delete the individual subfolders for each file you don't want to keep.
 
-Loading converted files takes up space in your system's live memory, so you will be limited by your machine’s RAM capacity about how many files you can load at a time. I will try to eventually provide estimates of how much data one can hope to load at a time, but that will also depend on your system. In the meantime, you can try yourself: if the software gets very slow or crashes, that was too much! My fault for coding without thinking about this limitation, and now it will take a while to change how my code manages data to overcome this. I’ll get around to it eventually but it will take a while.
+Loading converted files in the software takes up space in your system's live memory, so you will be limited by your machine’s RAM capacity about how many files you can load at a time.
 
 Conversion takes much longer than loading, so you may find it useful to just convert everything first, when you are not using the software, and then later load whichever files you want to look at.
 
-Last note: as I develop new features for CoFFee/Iskaffe, I may need to change the format of the converted data (usually, to convert more datagrams). If there is no more backward compatibility between a new version of Iskaffe and old converted data, Iskaffe will no longer recognize converted files as "converted" and you will need to re-convert them.
+Last note: as new features are developped for _CoFFee_ and _Iskaffe_, the format of the converted data (`fData`) may be changed. If there is no more backward compatibility between a new version of _Iskaffe_ and old converted data, _Iskaffe_ will no longer recognize converted files as "converted" and you will need to re-convert them.
 
 # 2. `Raw files` tab
 
